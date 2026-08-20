@@ -1,0 +1,1560 @@
+{
+  "source": {
+    "fileName": "M03_small.mxl",
+    "format": "MusicXML"
+  },
+  "metadata": {
+    "title": "M03_small",
+    "composer": null,
+    "keySignature": null,
+    "timeSignature": "4/4",
+    "tempo": null
+  },
+  "parts": [
+    {
+      "id": "Voice",
+      "name": "Voice",
+      "measures": [
+        {
+          "number": 1,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "note",
+              "offset": 0.0,
+              "voice": 1,
+              "pitch": {
+                "step": "C",
+                "alter": 1.0,
+                "octave": 4,
+                "name": "C#4",
+                "midi": 61
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.914,
+                "structure": 0.914,
+                "stem": 0.956,
+                "overall": 0.914,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "383"
+              }
+            },
+            {
+              "type": "note",
+              "offset": 1.0,
+              "voice": 1,
+              "pitch": {
+                "step": "D",
+                "alter": 1.0,
+                "octave": 4,
+                "name": "D#4",
+                "midi": 63
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.896,
+                "structure": 0.896,
+                "stem": 0.935,
+                "overall": 0.896,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "379"
+              }
+            },
+            {
+              "type": "note",
+              "offset": 2.0,
+              "voice": 1,
+              "pitch": {
+                "step": "E",
+                "alter": 0,
+                "octave": 4,
+                "name": "E4",
+                "midi": 64
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.578,
+                "structure": 0.578,
+                "stem": 0.887,
+                "overall": 0.578,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "424"
+              }
+            },
+            {
+              "type": "note",
+              "offset": 2.0,
+              "voice": 2,
+              "pitch": {
+                "step": "F",
+                "alter": 0,
+                "octave": 4,
+                "name": "F4",
+                "midi": 65
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.912,
+                "structure": 0.578,
+                "stem": 0.887,
+                "overall": 0.578,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "365"
+              }
+            },
+            {
+              "type": "note",
+              "offset": 3.0,
+              "voice": 1,
+              "pitch": {
+                "step": "F",
+                "alter": 1.0,
+                "octave": 4,
+                "name": "F#4",
+                "midi": 66
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.933,
+                "structure": 0.933,
+                "stem": 0.962,
+                "overall": 0.933,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "359"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.78,
+            "minimum": 0.578,
+            "eventCount": 5
+          }
+        },
+        {
+          "number": 2,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "note",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": {
+                "step": "G",
+                "alter": -1.0,
+                "octave": 4,
+                "name": "G-4",
+                "midi": 66
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.88,
+                "structure": 0.88,
+                "stem": 0.933,
+                "overall": 0.88,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "343"
+              }
+            },
+            {
+              "type": "note",
+              "offset": 1.0,
+              "voice": 2,
+              "pitch": {
+                "step": "A",
+                "alter": -1.0,
+                "octave": 4,
+                "name": "A-4",
+                "midi": 68
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.895,
+                "structure": 0.895,
+                "stem": 0.934,
+                "overall": 0.895,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "337"
+              }
+            },
+            {
+              "type": "note",
+              "offset": 2.0,
+              "voice": 2,
+              "pitch": {
+                "step": "B",
+                "alter": -1.0,
+                "octave": 4,
+                "name": "B-4",
+                "midi": 70
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.916,
+                "structure": 0.916,
+                "stem": 0.961,
+                "overall": 0.916,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "329"
+              }
+            },
+            {
+              "type": "note",
+              "offset": 3.0,
+              "voice": 2,
+              "pitch": {
+                "step": "C",
+                "alter": -1.0,
+                "octave": 5,
+                "name": "C-5",
+                "midi": 71
+              },
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": false,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.892,
+                "structure": 0.892,
+                "stem": 0.933,
+                "overall": 0.892,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "325"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.896,
+            "minimum": 0.88,
+            "eventCount": 4
+          }
+        },
+        {
+          "number": 3,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 1,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.697,
+                "overall": 0.697,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "749"
+              }
+            },
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.786,
+                "overall": 0.786,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "751"
+              }
+            },
+            {
+              "type": "rest",
+              "offset": 1.0,
+              "voice": 1,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 1.0,
+                "type": "quarter",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "752"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.76,
+            "minimum": 0.697,
+            "eventCount": 3
+          }
+        },
+        {
+          "number": 4,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "753"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 5,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "754"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 6,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "755"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 7,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "756"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 8,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "768"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 9,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "769"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 10,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "770"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 11,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "771"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 12,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "772"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 13,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "773"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 14,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "774"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 15,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "775"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 16,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.797,
+                "overall": 0.797,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "776"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.797,
+            "minimum": 0.797,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 17,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "777"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 18,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.784,
+                "overall": 0.784,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "791"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.784,
+            "minimum": 0.784,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 19,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.784,
+                "overall": 0.784,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "792"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.784,
+            "minimum": 0.784,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 20,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.784,
+                "overall": 0.784,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "793"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.784,
+            "minimum": 0.784,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 21,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.784,
+                "overall": 0.784,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "794"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.784,
+            "minimum": 0.784,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 22,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.784,
+                "overall": 0.784,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "795"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.784,
+            "minimum": 0.784,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 23,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.784,
+                "overall": 0.784,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "796"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.784,
+            "minimum": 0.784,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 24,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.784,
+                "overall": 0.784,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "797"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.784,
+            "minimum": 0.784,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 25,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.79,
+                "overall": 0.79,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "798"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.79,
+            "minimum": 0.79,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 26,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.79,
+                "overall": 0.79,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "799"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.79,
+            "minimum": 0.79,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 27,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 2.0,
+                "type": "half",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.794,
+                "overall": 0.794,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "800"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.794,
+            "minimum": 0.794,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 28,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "813"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 29,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": null,
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "814"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        },
+        {
+          "number": 30,
+          "timeSignature": "4/4",
+          "keySignature": null,
+          "barline": {
+            "left": null,
+            "right": "final",
+            "repeat": null
+          },
+          "events": [
+            {
+              "type": "rest",
+              "offset": 0.0,
+              "voice": 2,
+              "pitch": null,
+              "duration": {
+                "quarterLength": 4.0,
+                "type": "whole",
+                "dots": 0
+              },
+              "rest": true,
+              "chord": false,
+              "tie": null,
+              "slur": [],
+              "articulations": [],
+              "dynamic": null,
+              "confidence": {
+                "symbol": 0.798,
+                "overall": 0.798,
+                "source": "audiveris_ctx_grade",
+                "matchMethod": "staff_x_order",
+                "omrInterId": "815"
+              }
+            }
+          ],
+          "confidence": {
+            "average": 0.798,
+            "minimum": 0.798,
+            "eventCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "confidence": {
+    "average": 0.786,
+    "minimum": 0.578,
+    "measureCount": 30
+  },
+  "mapping": {
+    "omrHeadCount": 9,
+    "jsonNoteCount": 9,
+    "noteCountMatch": true,
+    "omrRestCount": 30,
+    "jsonRestCount": 30,
+    "restCountMatch": true
+  },
+  "review": {
+    "needsReview": true,
+    "level": "MEDIUM",
+    "reasons": [
+      "LOW_MINIMUM_CONFIDENCE"
+    ],
+    "threshold": 0.67
+  }
+}
